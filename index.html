@@ -8,16 +8,18 @@
 </head>
 <body> <!-- Área visível da página -->
     <main class="caixa">
-        <h1>Gerador de Senha automatica</h1>
-<input type="text" placeholder="Senha Gerada" readonly>
-<input type="number" id=" quantidade" value="8" min="1">
+        <h1>Gerador de Senha Automatica</h1>
+<input type="text" id="senha" placeholder="Senha Gerada" readonly>
+<label for="quantidade">Quantidade de caracteres</label>
+<input type="number" id="quantidade" value="8" min="1">
+
 <label>
 <input type="checkbox" id="minusculas" checked>
 LETRAS MINÚSCULAS
 </label>
 <label>
-<input type="checkbox" id="maiuculas" checked>
-LETRAS MAIÚSCULA
+<input type="checkbox" id="maiusculas" checked>
+LETRAS MAIÚSCULAS
 </label>
 <label>
 <input type="checkbox" id="numeros" checked>
